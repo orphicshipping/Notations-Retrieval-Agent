@@ -1,4 +1,4 @@
-# Notations Retrieval Agent
+# Schematic Retrieval Processor
 
 **Inspect authored system graphs, retrieve typed subgraphs and check eligibility for explicit numerical calls.**
 
